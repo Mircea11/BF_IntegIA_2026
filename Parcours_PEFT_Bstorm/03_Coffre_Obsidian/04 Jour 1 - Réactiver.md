@@ -14,12 +14,12 @@
 **Objectif.** Un poste prêt, un coffre Obsidian ouvert, un journal en route.
 
 **Ce qu’on fait**
-- [ ] Dézippez le dossier et rangez-le dans un chemin court, par exemple `C:\Parcours_PEFT_Bstorm`
-- [ ] Installez **Ollama** puis le modèle : `ollama pull gemma3:4b` (guide pratique, partie 1)
-- [ ] Installez **Python** et les bibliothèques (guide pratique, partie 2)
-- [ ] Lancez **Jupyter** depuis le dossier `01_Ressources` (guide pratique, partie 3)
-- [ ] Ouvrez `Capsule1_LCEL_JSON_guide.ipynb` et exécutez la cellule **« 0. Mise en place »** : elle doit afficher « Ollama répond »
-- [ ] Ouvrez le coffre **Obsidian** et **activez l’extension Kanban** (guide pratique, partie 5), vérifiez que la note `01 Kanban du parcours` s’affiche en colonnes, puis écrivez votre première entrée dans le [[08 Journal de bord]]
+- [x] Dézippez le dossier et rangez-le dans un chemin court, par exemple `C:\Parcours_PEFT_Bstorm`
+- [x] Installez **Ollama** puis le modèle : `ollama pull gemma3:4b` (guide pratique, partie 1)
+- [x] Installez **Python** et les bibliothèques (guide pratique, partie 2)
+- [x] Lancez **Jupyter** depuis le dossier `01_Ressources` (guide pratique, partie 3)
+- [x] Ouvrez `Capsule1_LCEL_JSON_guide.ipynb` et exécutez la cellule **« 0. Mise en place »** : elle doit afficher « Ollama répond »
+- [x] Ouvrez le coffre **Obsidian** et **activez l’extension Kanban** (guide pratique, partie 5), vérifiez que la note `01 Kanban du parcours` s’affiche en colonnes, puis écrivez votre première entrée dans le [[08 Journal de bord]]
 
 **Résultat concret.** La cellule « Mise en place » de la capsule 1 affiche « Ollama répond » avec `gemma3:4b` dans la liste des modèles.
 

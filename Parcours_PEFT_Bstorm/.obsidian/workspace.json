@@ -1,0 +1,215 @@
+{
+  "main": {
+    "id": "db4ce3090a90f3fe",
+    "type": "split",
+    "children": [
+      {
+        "id": "ec02ac1fe8109ddd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "902a4c2e094056fc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03_Coffre_Obsidian/04 Jour 1 - Réactiver.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "04 Jour 1 - Réactiver"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "35b873ff8af98969",
+    "type": "split",
+    "children": [
+      {
+        "id": "49e0d3b18c422c00",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1c22fd1e5682642d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "a391bc55fed48ca8",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "2162d2cd03ff89a7",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d0e63979ba47b171",
+    "type": "split",
+    "children": [
+      {
+        "id": "f9dce695e856ab15",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "91ddbc247be7b8ac",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "03_Coffre_Obsidian/04 Jour 1 - Réactiver.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "2d4052e56f97fad9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "03_Coffre_Obsidian/04 Jour 1 - Réactiver.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "75fa1a9a9f005057",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "3439237d8feee995",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "8765e6cbb46ace04",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "03_Coffre_Obsidian/04 Jour 1 - Réactiver.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-kanban:Create new board": false
+    }
+  },
+  "active": "902a4c2e094056fc",
+  "lastOpenFiles": [
+    "03_Coffre_Obsidian/03 Checklist du parcours.md",
+    "03_Coffre_Obsidian/04 Jour 1 - Réactiver.md",
+    "03_Coffre_Obsidian/Fiche Capsule 1 - LCEL et JSON.md",
+    "03_Coffre_Obsidian/00 Accueil.md",
+    "03_Coffre_Obsidian/02 Kanban des séries.md",
+    "03_Coffre_Obsidian/01 Kanban du parcours.md",
+    "01_Ressources/Capsule1_LCEL_JSON/Capsule1_LCEL_JSON_carte_mentale.png",
+    "00_COMMENCER_ICI/Guide_etudiant_Parcours_PEFT.pdf",
+    "01_Ressources/Capsule1_LCEL_JSON/ligne_de_base.json",
+    "00_COMMENCER_ICI/Cheat_sheet_Parcours_PEFT.pdf",
+    "03_Coffre_Obsidian/08 Journal de bord.md",
+    "01_Ressources/examples_et_execices_officiels/exercices/enonces/ex10_eval_rag.ipynb",
+    "01_Ressources/examples_et_execices_officiels/exercices/enonces/ex09_streamlit_etendu.ipynb",
+    "01_Ressources/examples_et_execices_officiels/exercices/enonces/ex08_pydantic_rapport.ipynb",
+    "01_Ressources/examples_et_execices_officiels/exercices/enonces/ex07_agent_sla.ipynb",
+    "01_Ressources/examples_et_execices_officiels/exercices/enonces/ex06_few_shot_intention.ipynb",
+    "01_Ressources/examples_et_execices_officiels/exercices/enonces/ex05_ingestion_robuste.ipynb",
+    "01_Ressources/examples_et_execices_officiels/exercices/enonces/ex04_premier_rag.ipynb",
+    "01_Ressources/examples_et_execices_officiels/examples/prompts/user_query.md",
+    "01_Ressources/examples_et_execices_officiels/examples/prompts/system_analyst.md"
+  ]
+}

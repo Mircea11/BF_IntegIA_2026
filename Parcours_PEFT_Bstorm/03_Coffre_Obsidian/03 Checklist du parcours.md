@@ -15,12 +15,12 @@ cssclasses: [checklist]
 
 *LangChain, RAG, exemples et schéma : tout ce que vous avez déjà vu, remis en réflexe · ⏱ ≈ 6 h 50 (journée dense)*
 
-- [ ] **[[04 Jour 1 - Réactiver#E1 · Préparer le terrain|E1 · Préparer le terrain]]** · ⏱ 30 min
-    - [ ] Résultat atteint : La cellule « Mise en place » de la capsule 1 affiche « Ollama répond » avec `gemma3:4b` dans la liste des modèles.
-    - [ ] Gardé : Première entrée du [[08 Journal de bord]] : machine, versions, ce qui a coincé.
-- [ ] **[[04 Jour 1 - Réactiver#E2 · Capsule 1 · LCEL et JSON|E2 · Capsule 1 · LCEL et JSON]]** · ⏱ 75 min
-    - [ ] Résultat atteint : Les 3 cellules de pause affichent ✅ et `ligne_de_base.json` est sauvegardé (votre score de départ).
-    - [ ] Gardé : [[Fiche Capsule 1 - LCEL et JSON]] complétée, avec votre propre schéma de la chaîne.
+- [x] **[[04 Jour 1 - Réactiver#E1 · Préparer le terrain|E1 · Préparer le terrain]]** · ⏱ 30 min
+    - [x] Résultat atteint : La cellule « Mise en place » de la capsule 1 affiche « Ollama répond » avec `gemma3:4b` dans la liste des modèles.
+    - [x] Gardé : Première entrée du [[08 Journal de bord]] : machine, versions, ce qui a coincé.
+- [x] **[[04 Jour 1 - Réactiver#E2 · Capsule 1 · LCEL et JSON|E2 · Capsule 1 · LCEL et JSON]]** · ⏱ 75 min
+    - [x] Résultat atteint : Les 3 cellules de pause affichent ✅ et `ligne_de_base.json` est sauvegardé (votre score de départ).
+    - [x] Gardé : [[Fiche Capsule 1 - LCEL et JSON]] complétée, avec votre propre schéma de la chaîne.
 - [ ] **[[04 Jour 1 - Réactiver#E3 · Séries à l’aveugle · capsule 1|E3 · Séries à l’aveugle · capsule 1]]** · ⏱ 20 min
     - [ ] Résultat atteint : Les quatre séries ⭐ affichent ✅, ou sont rangées dans « À refaire demain » du Kanban.
     - [ ] Gardé : Les cartes déplacées dans [[02 Kanban des séries]].

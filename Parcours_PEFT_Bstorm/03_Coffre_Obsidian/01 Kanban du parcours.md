@@ -1,6 +1,6 @@
 ---
 
-kanban-plugin: basic
+kanban-plugin: board
 
 ---
 
@@ -16,7 +16,6 @@ kanban-plugin: basic
 
 ## Jour 1 · Réactiver
 
-- [ ] [[04 Jour 1 - Réactiver#E1 · Préparer le terrain|E1 · Préparer le terrain]] — ⏱ 30 min
 - [ ] [[04 Jour 1 - Réactiver#E2 · Capsule 1 · LCEL et JSON|E2 · Capsule 1 · LCEL et JSON]] — ⏱ 75 min
 - [ ] [[04 Jour 1 - Réactiver#E3 · Séries à l’aveugle · capsule 1|E3 · Séries à l’aveugle · capsule 1]] — ⏱ 20 min
 - [ ] [[04 Jour 1 - Réactiver#E4 · Capsule 2 · RAG|E4 · Capsule 2 · RAG]] — ⏱ 90 min
@@ -49,6 +48,7 @@ kanban-plugin: basic
 
 ## En cours
 
+- [ ] [[04 Jour 1 - Réactiver#E1 · Préparer le terrain|E1 · Préparer le terrain]] — ⏱ 30 min
 
 
 ## Bloqué (j’ai noté mon blocage dans le journal)
@@ -61,8 +61,9 @@ kanban-plugin: basic
 
 
 
+
 %% kanban:settings
 ```
-{"kanban-plugin":"basic"}
+{"kanban-plugin":"board"}
 ```
 %%

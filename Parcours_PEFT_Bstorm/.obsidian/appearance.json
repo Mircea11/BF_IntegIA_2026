@@ -1,6 +1,7 @@
 {
- "accentColor": "#00b7b0",
- "enabledCssSnippets": [
-  "bstorm"
- ]
+  "accentColor": "#00b7b0",
+  "enabledCssSnippets": [
+    "bstorm"
+  ],
+  "showRibbon": true
 }
