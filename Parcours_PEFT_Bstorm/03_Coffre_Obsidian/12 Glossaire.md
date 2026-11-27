@@ -1,0 +1,54 @@
+# Glossaire
+
+Définitions courtes. Pour chaque terme, ajoutez **votre** exemple ou votre reformulation : c’est ce qui prouve que vous l’avez compris.
+
+- **LCEL** : LangChain Expression Language : la syntaxe qui enchaîne des blocs avec `|` (par exemple `prompt | llm | parser`).
+  - Avec mes mots : 
+- **Parser** : Bloc qui transforme le texte du modèle en donnée utilisable (par exemple un dictionnaire JSON).
+  - Avec mes mots : 
+- **Embedding** : Représentation d’un texte par une liste de nombres ; deux textes proches ont des embeddings proches.
+  - Avec mes mots : 
+- **Retriever** : Bloc qui retrouve les passages les plus proches de la question dans une base indexée (ici Chroma).
+  - Avec mes mots : 
+- **RAG** : Retrieval-Augmented Generation : on retrouve des documents, puis on les donne au modèle pour qu’il réponde à partir d’eux.
+  - Avec mes mots : 
+- **Few-shot** : Donner quelques exemples dans le prompt pour montrer le format et le comportement attendus.
+  - Avec mes mots : 
+- **Schéma Pydantic** : Description des champs attendus (noms, types, valeurs permises) qui permet de valider une sortie.
+  - Avec mes mots : 
+- **Ligne de base** : Score mesuré **avant** de changer quoi que ce soit : c’est ce qu’on cherche à battre.
+  - Avec mes mots : 
+- **Fine-tuning** : Réentraîner un modèle sur ses propres exemples pour changer son comportement.
+  - Avec mes mots : 
+- **PEFT** : Parameter-Efficient Fine-Tuning : famille de méthodes qui n’entraînent qu’une petite partie des paramètres.
+  - Avec mes mots : 
+- **LoRA** : Low-Rank Adaptation : on gèle le modèle et on entraîne de petites matrices ajoutées à certaines couches.
+  - Avec mes mots : 
+- **`r` (rang)** : Taille des petites matrices LoRA : plus `r` est grand, plus il y a de paramètres entraînables.
+  - Avec mes mots : 
+- **`lora_alpha`** : Facteur d’échelle appliqué à la mise à jour LoRA.
+  - Avec mes mots : 
+- **`target_modules`** : Les modules du modèle qui reçoivent des matrices LoRA (par exemple les projections d’attention).
+  - Avec mes mots : 
+- **QLoRA** : LoRA appliquée à un modèle de base **quantifié en 4 bits** : beaucoup moins de mémoire GPU.
+  - Avec mes mots : 
+- **Quantification (4 bits, NF4)** : Stocker les poids avec moins de bits pour économiser la mémoire ; NF4 est le type 4 bits utilisé par QLoRA.
+  - Avec mes mots : 
+- **Adaptateur** : Le petit fichier de poids LoRA produit par l’entraînement (ici `lora_ticketbot`).
+  - Avec mes mots : 
+- **Fusion (merge)** : Intégrer les poids de l’adaptateur dans le modèle de base pour obtenir un modèle autonome.
+  - Avec mes mots : 
+- **Chat template** : Le format exact (rôles, balises) dans lequel un modèle de chat attend la conversation.
+  - Avec mes mots : 
+- **Token** : Morceau de texte (mot, partie de mot) manipulé par le modèle.
+  - Avec mes mots : 
+- **SFT** : Supervised Fine-Tuning : entraînement sur des paires « entrée → réponse attendue ».
+  - Avec mes mots : 
+- **Perte (loss)** : Nombre qui mesure l’écart entre la réponse du modèle et la réponse attendue ; il doit baisser pendant l’entraînement.
+  - Avec mes mots : 
+- **Surapprentissage** : Le modèle apprend par cœur les exemples d’entraînement et généralise mal ; on le voit sur le jeu de test.
+  - Avec mes mots : 
+- **GGUF** : Format de fichier de modèle utilisé par llama.cpp et Ollama.
+  - Avec mes mots : 
+- **vLLM** : Serveur d’inférence qui expose un modèle (et ses adaptateurs LoRA) comme une API compatible OpenAI.
+  - Avec mes mots : 

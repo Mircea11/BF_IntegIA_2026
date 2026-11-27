@@ -1,0 +1,14 @@
+/* Bstorm Training */
+:root { --bs-turquoise:#00b7b0; --bs-teal:#00807b; --bs-navy:#151a4a; --bs-violet:#4b2e83; --bs-soft:#eef7f6; }
+.theme-light { --text-accent:var(--bs-teal); --interactive-accent:var(--bs-turquoise); --text-selection:rgba(0,183,176,.22); }
+.markdown-rendered h1, .markdown-source-view.mod-cm6 .cm-header-1 { color:var(--bs-navy); border-bottom:4px solid var(--bs-turquoise); padding-bottom:.2em; }
+.markdown-rendered h2, .markdown-source-view.mod-cm6 .cm-header-2 { color:var(--bs-teal); }
+.markdown-rendered h3, .markdown-source-view.mod-cm6 .cm-header-3 { color:var(--bs-violet); }
+.markdown-rendered strong { color:var(--bs-navy); }
+.markdown-rendered table th { background:var(--bs-soft); color:var(--bs-navy); }
+.callout { border-radius:12px; --callout-color:0,183,176; }
+.callout[data-callout="abstract"] { --callout-color:0,183,176; background:var(--bs-soft); }
+.callout[data-callout="question"] { --callout-color:75,46,131; }
+.kanban-plugin__lane-title-text { color:var(--bs-navy); font-weight:600; }
+.kanban-plugin__item { border-radius:12px; border:1px solid #dde7ee; }
+.kanban-plugin__lane { border-radius:12px; }

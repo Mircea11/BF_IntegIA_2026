@@ -1,0 +1,74 @@
+PARCOURS PEFT EN AUTONOMIE - Bstorm Training
+Intégrateur IA 2026 - Bruxelles Formation
+Fait par Didier Ukanda
+==================================================
+
+Vous êtes à la fin de votre formation : après ces 3 jours, il ne reste que
+votre TFF (travail de fin de formation). Il n'y a pas de cours : vous passez
+en pilote automatique, sur un chemin balisé. C'est une visite guidée de tout
+ce que vous avez déjà fait, puis vous apprenez PEFT, LoRA et QLoRA par
+vous-mêmes (Unsloth), et vous terminez par un projet final façon client.
+
+POUR CES TROIS JOURS, VOUS ÊTES SEULS.
+Jouez le jeu jusqu'au bout : je suis le client, et je ne suis pas technique.
+Je donne un besoin et un résultat attendu, pas la méthode. Comme un
+consultant, vous apprenez une technologie nouvelle (PEFT, LoRA, QLoRA) en
+même temps que vous avancez.
+
+TOUT EST EXPLIQUÉ EN DÉTAIL, ET C'EST VOULU : pas par doute sur vos
+compétences, mais pour que personne ne se perde. Lisez chaque étape.
+
+PAR OÙ COMMENCER (dans cet ordre)
+---------------------------------
+1. Ouvrez  Guide_etudiant_Parcours_PEFT.pdf  (dans ce dossier).
+   Lisez le mot de départ, puis la partie « Guide pratique » (installation,
+   ouvrir un notebook, suivre une capsule, Colab, Obsidian, Kanban, checklist).
+2. Installez Ollama, Python et les bibliothèques (parties 1 et 2 du guide).
+3. Installez Obsidian (https://obsidian.md/download), puis :
+   « Open folder as vault » -> choisissez le dossier  Parcours_PEFT_Bstorm
+   (le grand dossier, celui qui contient 00_COMMENCER_ICI, 01_Ressources...,
+   pas un sous-dossier). Dans le panneau de gauche, ouvrez 03_Coffre_Obsidian
+   puis la note  00 Accueil.
+   Le Kanban du parcours et la checklist s'y trouvent.
+   ATTENTION, AVANT D'OUVRIR UN KANBAN : activez l'extension Kanban.
+   Elle est déjà dans le dossier, il suffit de l'activer :
+     a) Obsidian demande « faire confiance à l'auteur du coffre ? » :
+        cliquez « Trust author and enable plugins ».
+     b) Sinon : Réglages (roue dentée en bas à gauche) -> Plugins communautaires
+        -> désactivez le « mode restreint » -> activez « Kanban ».
+     c) Si « Kanban » manque dans la liste : Parcourir -> tapez Kanban
+        -> celui de mgmeyers -> Installer -> Activer (Internet requis).
+   Test : la note « 01 Kanban du parcours » doit s'afficher en COLONNES.
+   Si vous voyez des lignes avec « - [ ] », l'extension n'est pas active.
+4. Suivez les 21 étapes jour par jour (le guide dit, pour chaque étape,
+   quel dossier et quel notebook ouvrir).
+
+CONTENU DU DOSSIER
+------------------
+00_COMMENCER_ICI/
+    Guide_etudiant_Parcours_PEFT.pdf   le guide complet (à lire en premier)
+    Cheat_sheet_Parcours_PEFT.pdf      tout le code du parcours, à garder
+    LISEZ-MOI.txt                      ce fichier
+01_Ressources/
+    Capsule1_LCEL_JSON, Capsule2_RAG, Capsule3_FewShot_Pydantic,
+    Capsule4_LoRA_QLoRA                carte mentale, vidéo, notebook guidé
+    Entrainement_a_l_aveugle/          45 séries d'entraînement
+    Quiz/                              Quiz 1 (ouvrir le .html)
+    Kit_PEFT/                          notebooks 01 à 04 pour Google Colab
+    Projet_final/                      cahier des charges (PDF) + notebook
+                                       (B6 facultatif : une page Streamlit)
+    Images_cheat_sheet/                cartes mentales utilisées dans les notes
+02_Corriges_a_ouvrir_apres_avoir_essaye/
+    Ouvrez-les APRÈS avoir essayé, pas avant.
+03_Coffre_Obsidian/
+    Notes, Kanbans, journal de bord, cheat sheet, fiches.
+
+RÈGLES D'OR
+-----------
+- Essayez avant de regarder le corrigé.
+- La documentation officielle d'abord, puis les indices dans l'ordre.
+- Un seul réglage à la fois quand vous entraînez ; notez tout dans le journal.
+- Bloqué ? Lisez l'erreur en entier, cherchez dans la doc, notez, avancez,
+  revenez plus tard.
+
+Courage et méthode : votre TFF vous attend, arrivez-y prêts.

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mémo & Quiz · Fine-tuning PEFT, LoRA, QLoRA</title>
+<style>
+:root{--navy:#0F2A3D;--teal:#14B8A6;--teal2:#0F9E8C;--bg:#F5F8FA;--line:#E1E8EE;--muted:#5B6B7A;--ok:#E6F7EF;--ko:#FDECEC}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--navy)}
+header{background:var(--navy);color:#fff;padding:26px 20px 0}.wrap{max-width:1000px;margin:auto}
+header .k{color:#5EEAD4;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+header h1{margin:6px 0 18px;font-size:28px}
+nav{display:flex;gap:4px}nav button{background:none;border:0;color:#BFD3DE;font:600 15px inherit;padding:12px 18px;border-radius:10px 10px 0 0;cursor:pointer}
+nav button.on{background:var(--bg);color:var(--navy)}
+main{padding:26px 20px 60px}.tab{display:none}.tab.on{display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.card h3{margin:0 0 8px;font-size:17px}.card p,.card li{font-size:15px;line-height:1.5;color:#2E4252}.card ul{padding-left:18px;margin:6px 0 0}
+.big{background:var(--navy);color:#fff;border-radius:14px;padding:20px 24px;font-size:20px;font-weight:700;margin-bottom:16px}.big span{color:#5EEAD4}
+code{background:#E7F7F4;color:#0B7A6C;padding:1px 6px;border-radius:5px;font-size:.9em}
+table{width:100%;border-collapse:collapse;font-size:14.5px}th{text-align:left;background:var(--navy);color:#fff;padding:9px 12px}td{padding:8px 12px;border-bottom:1px solid var(--line)}
+h2{font-size:21px;margin:26px 0 12px}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+label{font-weight:600;font-size:14px;display:block;margin:14px 0 6px}
+input[type=range]{width:100%;accent-color:var(--teal)}
+.seg{display:flex;gap:6px;flex-wrap:wrap}.seg button{flex:1;border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:10px;font:600 14px inherit;cursor:pointer;color:var(--navy)}
+.seg button.on{border-color:var(--teal);background:#E7F7F4;color:var(--teal2)}
+.res{font-size:46px;font-weight:800;color:var(--teal2)}.gpu{margin-top:12px}.gpu div{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.okk{color:#0B7A4B;font-weight:700}.nok{color:#C03535;font-weight:700}
+.bar{height:14px;background:#E7EEF3;border-radius:8px;overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:var(--teal)}
+.score{position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:2;display:flex;justify-content:space-between;align-items:center;font-weight:700}
+.q{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:14px}
+.q .n{font-size:12px;font-weight:700;color:var(--teal2);letter-spacing:.08em;text-transform:uppercase}
+.q h3{margin:6px 0 12px;font-size:16.5px;line-height:1.4}
+.q button.o{display:block;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin-bottom:8px;font:15px inherit;color:var(--navy);cursor:pointer}
+.q button.o:hover:not(:disabled){border-color:var(--teal)}
+.q button.good{background:var(--ok);border-color:#3BB37B}.q button.bad{background:var(--ko);border-color:#E06B6B}
+.ex{display:none;font-size:14.5px;line-height:1.5;background:#F3F7F9;border-left:4px solid var(--teal);padding:10px 14px;border-radius:0 8px 8px 0}
+.btn{background:var(--teal);color:#fff;border:0;border-radius:10px;padding:10px 18px;font:700 14px inherit;cursor:pointer}
+@media(max-width:700px){.calc{grid-template-columns:1fr}nav button{padding:10px}}
+</style></head><body>
+<header><div class="wrap"><div class="k">Intégrateur IA 2026 · Fine-tuning</div><h1>Mémo & Quiz · PEFT, LoRA, QLoRA</h1>
+<nav><button class="on" data-t="memo">📘 Mémo</button><button data-t="calc">🧮 Mémoire GPU</button><button data-t="quiz">✅ Quiz</button></nav></div></header>
+<main><div class="wrap">
+
+<section class="tab on" id="memo">
+<div class="big">Le RAG apporte des <span>connaissances</span>. Le fine-tuning apporte un <span>comportement</span>.</div>
+<div class="grid">
+<div class="card"><h3>✍️ Prompt → 📚 RAG → 🔧 Fine-tuning</h3><p>Toujours dans cet ordre. On fine-tune quand le format doit être parfait, quand un petit modèle local doit égaler un gros sur une tâche, quand les règles sont trop implicites pour un prompt, ou pour un ton très précis.</p></div>
+<div class="card"><h3>🧮 16 octets par paramètre</h3><p>Le fine-tuning complet stocke le poids (2), son gradient (2), les états d'Adam (8) et une copie maître (4). Un modèle de 7 milliards demande ≈ 112 Go. D'où <b>PEFT</b> : n'entraîner qu'une petite partie des paramètres.</p></div>
+<div class="card"><h3>🔌 LoRA</h3><p><code>W′ = W + (α/r)·B·A</code>. W est gelée. A (r × k) et B (d × r) sont entraînées, et B démarre à zéro. Avec r = 16 sur notre modèle : ≈ 18 M paramètres entraînés (1,2 %), pour un adaptateur d'environ 70 Mo.</p></div>
+<div class="card"><h3>🗜️ QLoRA</h3><p>La base est gelée et chargée en <b>4 bits (NF4)</b>, et les adaptateurs restent en 16 bits. Un modèle 7B s'entraîne avec ≈ 6 Go. Dans Unsloth : <code>load_in_4bit=True</code>.</p></div>
+<div class="card"><h3>📄 Les données</h3><ul><li>Une conversation par ligne dans un <code>.jsonl</code></li><li>La qualité avant la quantité : quelques centaines d'exemples cohérents suffisent</li><li>Des formulations variées</li><li>Un jeu de test séparé, des données anonymisées</li></ul></div>
+<div class="card"><h3>🎯 train_on_responses_only</h3><p>La perte n'est calculée que sur la réponse de l'assistant. Le modèle apprend à répondre, pas à recopier le prompt.</p></div>
+<div class="card"><h3>📈 La courbe de perte</h3><ul><li>Descend puis se stabilise : tout va bien</li><li>Reste plate : taux d'apprentissage trop faible, ou données mal formatées</li><li>Oscille : taux d'apprentissage trop élevé</li><li>Tombe à zéro : surapprentissage probable</li></ul></div>
+<div class="card"><h3>📦 Livrer</h3><ul><li><b>Adaptateur</b> (~70 Mo) : avec vLLM, plusieurs pour un seul modèle de base</li><li><b>Fusionné 16 bits</b> (~3 Go) : modèle autonome</li><li><b>GGUF q4_k_m</b> (~1 Go) : Ollama, LM Studio</li></ul></div>
+<div class="card"><h3>🚀 vLLM multi-LoRA</h3><p><code>vllm serve &lt;base&gt; --enable-lora --lora-modules ticketbot=./lora_ticketbot</code>. Le serveur expose la base et <code>ticketbot</code> via l'API OpenAI : on change simplement le paramètre <code>model</code>.</p></div>
+</div>
+<h2>Les hyperparamètres</h2>
+<div class="card" style="padding:0;overflow:hidden"><table>
+<tr><th>Paramètre</th><th>Départ</th><th>Si on l'augmente</th></tr>
+<tr><td><code>r</code></td><td>16</td><td>Plus de capacité et de mémoire, risque de surapprentissage</td></tr>
+<tr><td><code>lora_alpha</code></td><td>= r</td><td>Effet plus fort (∝ α / r)</td></tr>
+<tr><td><code>learning_rate</code></td><td>2e-4</td><td>Apprend plus vite, instable au-delà de ~5e-4. En fine-tuning complet : 2e-5</td></tr>
+<tr><td><code>num_train_epochs</code></td><td>1 à 3</td><td>Le modèle finit par réciter</td></tr>
+<tr><td>Batch effectif</td><td>8 à 16</td><td>Courbe plus lisse, mais moins de pas</td></tr>
+<tr><td><code>target_modules</code></td><td>q, k, v, o, gate, up, down</td><td>Toutes les projections : le réglage recommandé</td></tr>
+</table></div>
+</section>
+
+<section class="tab" id="calc">
+<div class="calc">
+<div class="card">
+<h3>Estimer la mémoire nécessaire à l'entraînement</h3>
+<label>Taille du modèle : <span id="nv">7</span> milliards de paramètres</label>
+<input type="range" id="n" min="0.5" max="70" step="0.5" value="7">
+<label>Méthode</label>
+<div class="seg" id="m"><button data-m="full">Complet</button><button data-m="lora">LoRA</button><button data-m="qlora" class="on">QLoRA</button></div>
+<p style="font-size:13px;color:var(--muted);margin-top:16px">Ordre de grandeur, pour des séquences courtes et un petit batch. Complet ≈ 16 octets par paramètre. LoRA ≈ 2 octets par paramètre pour la base en 16 bits. QLoRA ≈ 0,6 octet par paramètre. On ajoute environ 1,5 Go pour les activations et l'adaptateur.</p>
+</div>
+<div class="card"><div style="font-size:14px;color:var(--muted)">Mémoire GPU estimée</div><div class="res" id="r">—</div><div class="gpu" id="g"></div></div>
+</div>
+</section>
+
+<section class="tab" id="quiz">
+<div class="score"><span id="sc">Score : 0 / 0</span><button class="btn" id="reset">Recommencer</button></div>
+<div id="qs"></div>
+</section>
+</div></main>
+<script>
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll("nav button,.tab").forEach(x=>x.classList.remove("on"));
+  b.classList.add("on");document.getElementById(b.dataset.t).classList.add("on")});
+
+// ---- calculateur
+const GPUS=[["T4 (Colab gratuit)",15],["RTX 4090",24],["L4",24],["A100 40 Go",40],["A100 / H100 80 Go",80]];
+let meth="qlora";
+function calc(){
+  const n=+document.getElementById("n").value;document.getElementById("nv").textContent=n;
+  const go=meth==="full"?16*n:meth==="lora"?2*n+1.5:0.6*n+1.5;
+  document.getElementById("r").textContent="≈ "+(go<10?go.toFixed(1):Math.round(go))+" Go";
+  document.getElementById("g").innerHTML=GPUS.map(([nom,v])=>`<div><span>${nom} · ${v} Go</span><span class="${go<=v?"okk":"nok"}">${go<=v?"✓ tient":"✗ trop juste"}</span></div><div class="bar"><i style="width:${Math.min(100,100*go/v)}%;background:${go<=v?"#14B8A6":"#E06B6B"}"></i></div>`).join("");
+}
+document.getElementById("n").oninput=calc;
+document.querySelectorAll("#m button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#m button").forEach(x=>x.classList.remove("on"));b.classList.add("on");meth=b.dataset.m;calc()});
+calc();
+
+// ---- quiz
+const Q=[
+["Une entreprise veut un chatbot qui répond sur ses procédures internes, mises à jour chaque mois. Que choisir ?",["Fine-tuning","RAG","Un plus gros modèle","Augmenter la température"],1,"Les procédures sont des connaissances qui changent. Le RAG va les chercher à chaque question, sans réentraînement."],
+["Quel besoin justifie le mieux un fine-tuning ?",["Connaître les prix du catalogue","Répondre en français","Produire un JSON au format exact de la maison, sur 10 000 e-mails par jour","Citer ses sources"],2,"Un format strict et une tâche répétitive à grande échelle : c'est un comportement, donc du fine-tuning."],
+["Combien d'octets par paramètre faut-il environ pour un fine-tuning complet avec Adam ?",["2","4","8","16"],3,"Poids (2) + gradient (2) + états d'Adam (8) + copie maître (4) ≈ 16 octets."],
+["Que signifie PEFT ?",["Parameter-Efficient Fine-Tuning","Pre-trained Encoder Fine-Tuning","Prompt Engineering For Transformers","Parallel Efficient Fast Training"],0,"Le fine-tuning économe en paramètres : on n'entraîne qu'une petite partie du modèle."],
+["Avec LoRA, que devient la matrice W d'origine pendant l'entraînement ?",["Elle est entraînée normalement","Elle est gelée","Elle est supprimée","Elle est quantifiée en 2 bits"],1,"W ne bouge pas. Seules les petites matrices A et B sont entraînées."],
+["Pourquoi B est-elle initialisée à zéro ?",["Pour économiser de la mémoire","Pour qu'au départ le modèle soit exactement le modèle d'origine","Pour accélérer la quantification","Par convention, sans effet"],1,"B·A = 0 au départ : on part du modèle d'origine et on s'en écarte progressivement."],
+["Pour une matrice 1536 × 1536 et r = 16, combien de nombres contiennent A et B ensemble ?",["16","24 576","49 152","2 359 296"],2,"16 × (1536 + 1536) = 49 152, soit environ 2 % des 2,36 millions de W."],
+["Que règle le paramètre r ?",["Le taux d'apprentissage","Le rang, c'est-à-dire la capacité de l'adaptateur","Le nombre d'époques","La taille du batch"],1,"Plus r est grand, plus l'adaptateur peut apprendre, et plus il pèse."],
+["Qu'est-ce que QLoRA ?",["LoRA appliqué uniquement aux couches d'attention","LoRA sur un modèle de base quantifié en 4 bits","Une version de LoRA sans matrice B","Un format d'export pour Ollama"],1,"La base est gelée en 4 bits (NF4) et les adaptateurs sont entraînés en 16 bits."],
+["Dans Unsloth, quel argument active QLoRA ?",["use_qlora=True","load_in_4bit=True","quantize='nf4'","r=4"],1,"from_pretrained(..., load_in_4bit=True) charge la base en 4 bits."],
+["Quel taux d'apprentissage de départ pour LoRA ?",["2e-6","2e-5","2e-4","2e-1"],2,"2e-4, soit environ 10 fois plus qu'en fine-tuning complet : peu de paramètres, partis de zéro."],
+["La perte tombe presque à 0 après 6 époques. Que soupçonner ?",["Un taux d'apprentissage trop faible","Un surapprentissage","Un GPU trop lent","Un bon résultat, sans risque"],1,"Le modèle récite ses exemples. On vérifie sur le jeu de test et sur des tickets inédits."],
+["À quoi sert train_on_responses_only ?",["À n'entraîner que la dernière couche","À calculer la perte uniquement sur la réponse de l'assistant","À supprimer le prompt système","À ignorer les exemples trop longs"],1,"Le modèle n'est corrigé que sur ce qu'il doit produire. Il apprend à répondre, pas à recopier le prompt."],
+["Qu'est-ce que le chat template ?",["Un modèle de prompt marketing","La mise en forme d'une conversation en un seul texte balisé","Une interface de chat","Un format de fichier"],1,"Le modèle ne voit pas des messages, mais un texte avec des balises comme <|im_start|>user."],
+["Quelle règle sur les données est la plus importante ?",["Le maximum d'exemples, même incohérents","Des exemples cohérents et variés, et un test séparé","Des exemples tous formulés pareil","Mélanger le test et l'entraînement"],1,"200 exemples cohérents valent mieux que 5 000 contradictoires. Et jamais d'exemple du test dans l'entraînement."],
+["Quel format choisir pour faire tourner le modèle sur un PC sans GPU avec Ollama ?",["L'adaptateur LoRA seul","Le modèle fusionné 16 bits","GGUF q4_k_m","Un checkpoint PyTorch"],2,"Le GGUF quantifié (~1 Go) est le format de llama.cpp, Ollama et LM Studio."],
+["Avec vLLM, quelle option déclare un adaptateur ?",["--adapter","--enable-lora --lora-modules nom=chemin","--peft","--merge-lora"],1,"Le serveur expose alors la base et l'adaptateur, sous le nom donné, via l'API OpenAI."],
+["Pourquoi --dtype half sur un GPU T4 ?",["Pour diviser la mémoire par deux","Parce que le T4 ne gère pas le bfloat16","Pour activer LoRA","Pour quantifier en 4 bits"],1,"Le T4 (architecture Turing) ne gère pas le bfloat16 : on force le float16."],
+["Après le fine-tuning, TicketBot répond en JSON à « Quelle est la capitale de la Belgique ? ». Pourquoi ?",["vLLM est mal configuré","Il n'a vu que des tickets : il a perdu une partie de son comportement général","La température est trop basse","L'adaptateur est corrompu"],1,"C'est l'oubli catastrophique. On ajoute des exemples hors sujet aux données d'entraînement."],
+["Un fine-tuning peut affaiblir les garde-fous d'un modèle. Que faire ?",["Rien, c'est impossible","Retester le modèle fine-tuné avec un outil comme Garak","Augmenter r","Supprimer le prompt système"],1,"On repasse les tests de sécurité sur le modèle fine-tuné, comme sur n'importe quel nouveau modèle."]
+];
+let ok=0,done=0;
+function render(){
+  ok=0;done=0;upd();
+  document.getElementById("qs").innerHTML=Q.map(([q,o,c,e],i)=>`<div class="q" data-c="${c}"><div class="n">Question ${i+1} / ${Q.length}</div><h3>${q.replace(/</g,"&lt;")}</h3>${o.map((x,j)=>`<button class="o" data-j="${j}">${String.fromCharCode(65+j)}. ${x}</button>`).join("")}<div class="ex">${e.replace(/</g,"&lt;")}</div></div>`).join("");
+  document.querySelectorAll(".q").forEach(d=>d.querySelectorAll("button.o").forEach(b=>b.onclick=()=>{
+    const c=+d.dataset.c,j=+b.dataset.j;d.querySelectorAll("button.o").forEach(x=>x.disabled=true);
+    d.querySelectorAll("button.o")[c].classList.add("good");if(j!==c)b.classList.add("bad");else ok++;
+    done++;d.querySelector(".ex").style.display="block";upd();}));
+}
+function upd(){document.getElementById("sc").textContent=`Score : ${ok} / ${done}`+(done===Q.length?(ok>=16?" · 🎉 Prêt !":" · Relisez le mémo et recommencez"):"")}
+document.getElementById("reset").onclick=render;render();
+</script>
+</body></html>
