@@ -16,19 +16,11 @@ kanban-plugin: board
 
 ## Jour 1 · Réactiver
 
-- [ ] [[04 Jour 1 - Réactiver#E2 · Capsule 1 · LCEL et JSON|E2 · Capsule 1 · LCEL et JSON]] — ⏱ 75 min
-- [ ] [[04 Jour 1 - Réactiver#E3 · Séries à l’aveugle · capsule 1|E3 · Séries à l’aveugle · capsule 1]] — ⏱ 20 min
-- [ ] [[04 Jour 1 - Réactiver#E4 · Capsule 2 · RAG|E4 · Capsule 2 · RAG]] — ⏱ 90 min
-- [ ] [[04 Jour 1 - Réactiver#E5 · Séries à l’aveugle · capsule 2|E5 · Séries à l’aveugle · capsule 2]] — ⏱ 20 min
-- [ ] [[04 Jour 1 - Réactiver#E6 · Capsule 3 · Exemples, schéma, mesure|E6 · Capsule 3 · Exemples, schéma, mesure]] — ⏱ 105 min
-- [ ] [[04 Jour 1 - Réactiver#E7 · Séries à l’aveugle · capsule 3 et mélange|E7 · Séries à l’aveugle · capsule 3 et mélange]] — ⏱ 30 min
-- [ ] [[04 Jour 1 - Réactiver#E8 · Quiz 1 et bilan du jour 1|E8 · Quiz 1 et bilan du jour 1]] — ⏱ 40 min
 
 
 ## Jour 2 · Comprendre
 
 - [ ] [[05 Jour 2 - Comprendre#E9 · Échauffement|E9 · Échauffement]] — ⏱ 15 min
-- [ ] [[05 Jour 2 - Comprendre#E10 · Capsule 4 · LoRA et QLoRA|E10 · Capsule 4 · LoRA et QLoRA]] — ⏱ 90 min
 - [ ] [[05 Jour 2 - Comprendre#E11 · Séries à l’aveugle · LoRA et QLoRA|E11 · Séries à l’aveugle · LoRA et QLoRA]] — ⏱ 40 min
 - [ ] [[05 Jour 2 - Comprendre#E12 · Chasse à la documentation · D1 à D4|E12 · Chasse à la documentation · D1 à D4]] — ⏱ 60 min
 - [ ] [[05 Jour 2 - Comprendre#E13 · Colab : préparer le GPU|E13 · Colab : préparer le GPU]] — ⏱ 30 min
@@ -48,7 +40,8 @@ kanban-plugin: board
 
 ## En cours
 
-- [ ] [[04 Jour 1 - Réactiver#E1 · Préparer le terrain|E1 · Préparer le terrain]] — ⏱ 30 min
+- [ ] [[05 Jour 2 - Comprendre#E10 · Capsule 4 · LoRA et QLoRA|E10 · Capsule 4 · LoRA et QLoRA]] — ⏱ 90 min
+- [ ] [[04 Jour 1 - Réactiver#E8 · Quiz 1 et bilan du jour 1|E8 · Quiz 1 et bilan du jour 1]] — ⏱ 40 min
 
 
 ## Bloqué (j’ai noté mon blocage dans le journal)
@@ -58,6 +51,13 @@ kanban-plugin: board
 ## Terminé ✅
 
 **Complete**
+- [x] [[04 Jour 1 - Réactiver#E1 · Préparer le terrain|E1 · Préparer le terrain]] — ⏱ 30 min
+- [x] [[04 Jour 1 - Réactiver#E5 · Séries à l’aveugle · capsule 2|E5 · Séries à l’aveugle · capsule 2]] — ⏱ 20 min
+- [x] [[04 Jour 1 - Réactiver#E2 · Capsule 1 · LCEL et JSON|E2 · Capsule 1 · LCEL et JSON]] — ⏱ 75 min
+- [x] [[04 Jour 1 - Réactiver#E4 · Capsule 2 · RAG|E4 · Capsule 2 · RAG]] — ⏱ 90 min
+- [x] [[04 Jour 1 - Réactiver#E6 · Capsule 3 · Exemples, schéma, mesure|E6 · Capsule 3 · Exemples, schéma, mesure]] — ⏱ 105 min
+- [x] [[04 Jour 1 - Réactiver#E3 · Séries à l’aveugle · capsule 1|E3 · Séries à l’aveugle · capsule 1]] — ⏱ 20 min
+- [x] [[04 Jour 1 - Réactiver#E7 · Séries à l’aveugle · capsule 3 et mélange|E7 · Séries à l’aveugle · capsule 3 et mélange]] — ⏱ 30 min
 
 
 

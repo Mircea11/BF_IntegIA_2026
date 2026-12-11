@@ -58,10 +58,10 @@
 **Objectif.** Que la syntaxe LCEL devienne un réflexe.
 
 **Ce qu’on fait**
-- [ ] Ouvrez `Entrainement_aveugle.ipynb` et exécutez la **« Cellule 0 »** (elle prépare le faux modèle et les contrôles)
-- [ ] Faites **A1, A3, A7 et A9** (les séries ⭐), une cellule à la fois (**Maj + Entrée**), sans « Tout exécuter »
-- [ ] Règle d’or : ni capsule ni corrigé ouverts pendant une série ; bloqué plus de 2 minutes → regardez la carte mentale
-- [ ] Une série réussie : cochez-la dans [[02 Kanban des séries]] ; une série ratée : rangez-la dans « À refaire demain »
+- [x] Ouvrez `Entrainement_aveugle.ipynb` et exécutez la **« Cellule 0 »** (elle prépare le faux modèle et les contrôles)
+- [x] Faites **A1, A3, A7 et A9** (les séries ⭐), une cellule à la fois (**Maj + Entrée**), sans « Tout exécuter »
+- [x] Règle d’or : ni capsule ni corrigé ouverts pendant une série ; bloqué plus de 2 minutes → regardez la carte mentale
+- [x] Une série réussie : cochez-la dans [[02 Kanban des séries]] ; une série ratée : rangez-la dans « À refaire demain »
 
 **Résultat concret.** Les quatre séries ⭐ affichent ✅, ou sont rangées dans « À refaire demain » du Kanban.
 
@@ -80,12 +80,12 @@
 **Objectif.** Construire un assistant qui répond à partir de documents… et qui sait dire « Je ne sais pas. »
 
 **Ce qu’on fait**
-- [ ] **Carte mentale (2 min)** : ouvrez le fichier [[Capsule2_RAG_carte_mentale.png]] et regardez-la en entier
-- [ ] **Vidéo** : lancez [[Capsule2_RAG_video_sans_son.mp4]] (sans son : tout est écrit à l’écran). Elle s’arrête 3 fois : ce sont les **⏸ PAUSE 1, 2, 3**
-- [ ] **Notebook** : ouvrez `Capsule2_RAG_guide.ipynb` dans Jupyter (voir [[11 Guide pratique - installer et ouvrir#4 · Ouvrir un notebook|le guide pratique, partie 4]]). À chaque pause, trouvez la section « ⏸ PAUSE n » et complétez la cellule d’exercice
-- [ ] Ouvrez les **indices 1, 2, 3 dans l’ordre**, seulement si vous êtes bloqués, puis exécutez la cellule de vérification (✅ ou ❌)
-- [ ] Finissez par la section **« Test de sortie »** : sans regarder le notebook
-- [ ] Section « Répare le RAG cassé » : la chaîne contient **trois bugs** à trouver puis à corriger
+- [x] **Carte mentale (2 min)** : ouvrez le fichier [[Capsule2_RAG_carte_mentale.png]] et regardez-la en entier
+- [x] **Vidéo** : lancez [[Capsule2_RAG_video_sans_son.mp4]] (sans son : tout est écrit à l’écran). Elle s’arrête 3 fois : ce sont les **⏸ PAUSE 1, 2, 3**
+- [x] **Notebook** : ouvrez `Capsule2_RAG_guide.ipynb` dans Jupyter (voir [[11 Guide pratique - installer et ouvrir#4 · Ouvrir un notebook|le guide pratique, partie 4]]). À chaque pause, trouvez la section « ⏸ PAUSE n » et complétez la cellule d’exercice
+- [x] Ouvrez les **indices 1, 2, 3 dans l’ordre**, seulement si vous êtes bloqués, puis exécutez la cellule de vérification (✅ ou ❌)
+- [x] Finissez par la section **« Test de sortie »** : sans regarder le notebook
+- [x] Section « Répare le RAG cassé » : la chaîne contient **trois bugs** à trouver puis à corriger
 
 **Résultat concret.** 3 ✅ et un RAG qui répond à partir des fiches, et qui refuse de répondre quand l’information n’y est pas.
 

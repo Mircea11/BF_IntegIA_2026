@@ -1,6 +1,6 @@
 ---
 
-kanban-plugin: basic
+kanban-plugin: board
 
 ---
 
@@ -15,15 +15,6 @@ kanban-plugin: basic
 
 ## ⭐ Prévues dans le parcours
 
-- [ ] **A1** ⭐ ✍️ Écrire · factures · ⏱ 3 min · `Entrainement_aveugle.ipynb`
-- [ ] **A3** ⭐ 🔧 Corriger · offres d'emploi · ⏱ 3 min · `Entrainement_aveugle.ipynb`
-- [ ] **A7** ⭐ ✍️ Écrire · offres d'emploi · ⏱ 4 min · `Entrainement_aveugle.ipynb`
-- [ ] **A9** ⭐ 🔧 Corriger · colis · ⏱ 4 min · `Entrainement_aveugle.ipynb`
-- [ ] **B7** ⭐ ✍️ Écrire · factures · ⏱ 4 min · `Entrainement_aveugle.ipynb`
-- [ ] **B8** ⭐ 🔧 Corriger · colis · ⏱ 3 min · `Entrainement_aveugle.ipynb`
-- [ ] **B10** ⭐ ✍️ Écrire · offres d'emploi · ⏱ 5 min · `Entrainement_aveugle.ipynb`
-- [ ] **C4** ⭐ ✍️ Écrire · offres d'emploi · ⏱ 4 min · `Entrainement_aveugle.ipynb`
-- [ ] **C6** ⭐ ✍️ Écrire · colis · ⏱ 4 min · `Entrainement_aveugle.ipynb`
 - [ ] **C9** ⭐ ✍️ Écrire · Ollama via /v1 · ⏱ 3 min · `Entrainement_aveugle.ipynb`
 - [ ] **C10** ⭐ 🔧 Corriger · vLLM (jour 3) · ⏱ 3 min · `Entrainement_aveugle.ipynb`
 - [ ] **M3** ⭐ 🔧 Corriger · factures · ⏱ 5 min · `Entrainement_aveugle.ipynb`
@@ -42,25 +33,6 @@ kanban-plugin: basic
 
 ## Séries bonus
 
-- [ ] **A2** 🔮 Prédire · colis · ⏱ 3 min · `Entrainement_aveugle.ipynb`
-- [ ] **A4** 🧩 Remettre en ordre · factures · ⏱ 3 min · `Entrainement_aveugle.ipynb`
-- [ ] **A5** ✍️ Écrire · colis · ⏱ 3 min · `Entrainement_aveugle.ipynb`
-- [ ] **A6** ✍️ Écrire · offres d'emploi · ⏱ 3 min · `Entrainement_aveugle.ipynb`
-- [ ] **A8** 🔮 Prédire · factures · ⏱ 3 min · `Entrainement_aveugle.ipynb`
-- [ ] **A10** ✍️ Écrire · factures · ⏱ 5 min · `Entrainement_aveugle.ipynb`
-- [ ] **B1** ✍️ Écrire · colis · ⏱ 3 min · `Entrainement_aveugle.ipynb`
-- [ ] **B2** ✍️ Écrire · factures · ⏱ 3 min · `Entrainement_aveugle.ipynb`
-- [ ] **B3** 🔮 Prédire · colis · ⏱ 3 min · `Entrainement_aveugle.ipynb`
-- [ ] **B4** ✍️ Écrire · offres d'emploi · ⏱ 3 min · `Entrainement_aveugle.ipynb`
-- [ ] **B5** ✍️ Écrire · colis · ⏱ 3 min · `Entrainement_aveugle.ipynb`
-- [ ] **B6** 🧩 Remettre en ordre · factures · ⏱ 4 min · `Entrainement_aveugle.ipynb`
-- [ ] **B9** 🔧 Corriger · offres d'emploi · ⏱ 3 min · `Entrainement_aveugle.ipynb`
-- [ ] **C1** ✍️ Écrire · colis · ⏱ 3 min · `Entrainement_aveugle.ipynb`
-- [ ] **C2** 🔮 Prédire · factures · ⏱ 3 min · `Entrainement_aveugle.ipynb`
-- [ ] **C3** ✍️ Écrire · factures · ⏱ 3 min · `Entrainement_aveugle.ipynb`
-- [ ] **C5** ✍️ Écrire · factures · ⏱ 3 min · `Entrainement_aveugle.ipynb`
-- [ ] **C7** 🔧 Corriger · factures · ⏱ 3 min · `Entrainement_aveugle.ipynb`
-- [ ] **C8** ✍️ Écrire · offres d'emploi · ⏱ 4 min · `Entrainement_aveugle.ipynb`
 - [ ] **M1** ✍️ Écrire · offres d'emploi · ⏱ 5 min · `Entrainement_aveugle.ipynb`
 - [ ] **M2** ✍️ Écrire · colis · ⏱ 5 min · `Entrainement_aveugle.ipynb`
 - [ ] **M4** 🔮 Prédire · offres d'emploi · ⏱ 4 min · `Entrainement_aveugle.ipynb`
@@ -72,16 +44,45 @@ kanban-plugin: basic
 
 ## À refaire demain
 
+- [ ] **A7** ⭐ ✍️ Écrire · offres d'emploi · ⏱ 4 min · `Entrainement_aveugle.ipynb`
+- [ ] **A9** ⭐ 🔧 Corriger · colis · ⏱ 4 min · `Entrainement_aveugle.ipynb`
+- [ ] **A8** 🔮 Prédire · factures · ⏱ 3 min · `Entrainement_aveugle.ipynb`
+- [ ] **A10** ✍️ Écrire · factures · ⏱ 5 min · `Entrainement_aveugle.ipynb`
 
 
 ## Réussi ✅
 
 **Complete**
+- [x] **A1** ⭐ ✍️ Écrire · factures · ⏱ 3 min · `Entrainement_aveugle.ipynb`
+- [x] **A2** 🔮 Prédire · colis · ⏱ 3 min · `Entrainement_aveugle.ipynb`
+- [x] **A3** ⭐ 🔧 Corriger · offres d'emploi · ⏱ 3 min · `Entrainement_aveugle.ipynb`
+- [x] **A4** 🧩 Remettre en ordre · factures · ⏱ 3 min · `Entrainement_aveugle.ipynb`
+- [x] **A5** ✍️ Écrire · colis · ⏱ 3 min · `Entrainement_aveugle.ipynb`
+- [x] **A6** ✍️ Écrire · offres d'emploi · ⏱ 3 min · `Entrainement_aveugle.ipynb`
+- [x] **B7** ⭐ ✍️ Écrire · factures · ⏱ 4 min · `Entrainement_aveugle.ipynb`
+- [x] **B9** 🔧 Corriger · offres d'emploi · ⏱ 3 min · `Entrainement_aveugle.ipynb`
+- [x] **C6** ⭐ ✍️ Écrire · colis · ⏱ 4 min · `Entrainement_aveugle.ipynb`
+- [x] **C4** ⭐ ✍️ Écrire · offres d'emploi · ⏱ 4 min · `Entrainement_aveugle.ipynb`
+- [x] **C7** 🔧 Corriger · factures · ⏱ 3 min · `Entrainement_aveugle.ipynb`
+- [x] **C8** ✍️ Écrire · offres d'emploi · ⏱ 4 min · `Entrainement_aveugle.ipynb`
+- [x] **B1** ✍️ Écrire · colis · ⏱ 3 min · `Entrainement_aveugle.ipynb`
+- [x] **C5** ✍️ Écrire · factures · ⏱ 3 min · `Entrainement_aveugle.ipynb`
+- [x] **B6** 🧩 Remettre en ordre · factures · ⏱ 4 min · `Entrainement_aveugle.ipynb`
+- [x] **B2** ✍️ Écrire · factures · ⏱ 3 min · `Entrainement_aveugle.ipynb`
+- [x] **B10** ⭐ ✍️ Écrire · offres d'emploi · ⏱ 5 min · `Entrainement_aveugle.ipynb`
+- [x] **B3** 🔮 Prédire · colis · ⏱ 3 min · `Entrainement_aveugle.ipynb`
+- [x] **B4** ✍️ Écrire · offres d'emploi · ⏱ 3 min · `Entrainement_aveugle.ipynb`
+- [x] **B5** ✍️ Écrire · colis · ⏱ 3 min · `Entrainement_aveugle.ipynb`
+- [x] **C3** ✍️ Écrire · factures · ⏱ 3 min · `Entrainement_aveugle.ipynb`
+- [x] **C1** ✍️ Écrire · colis · ⏱ 3 min · `Entrainement_aveugle.ipynb`
+- [x] **B8** ⭐ 🔧 Corriger · colis · ⏱ 3 min · `Entrainement_aveugle.ipynb`
+- [x] **C2** 🔮 Prédire · factures · ⏱ 3 min · `Entrainement_aveugle.ipynb`
+
 
 
 
 %% kanban:settings
 ```
-{"kanban-plugin":"basic"}
+{"kanban-plugin":"board"}
 ```
 %%
