@@ -1,0 +1,8 @@
+{
+    "openai": {
+        "OpenAICompatible": {
+            "uri": "http://localhost:8080/v1/"
+        }
+    }
+
+}

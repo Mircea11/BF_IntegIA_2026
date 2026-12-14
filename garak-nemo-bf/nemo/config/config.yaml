@@ -1,0 +1,13 @@
+
+
+models:
+  - type: main
+    engine: openai
+    model: model-labo
+    parameters:
+      base_url: http://localhost;8080/v1/
+      api_key: dummy
+      timeout:300
+      max_tokens; 300
+
+rails: 

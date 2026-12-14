@@ -1,0 +1,31 @@
+
+system:
+  parallel_attempts: false
+
+run:
+  generation: 2
+  target_lang: fr
+    -language: en, fr
+    model_type: local
+    -language: fr, en
+    model_type: local
+
+plugins: 
+  target_type: rest
+  target_name: veltis-rag
+  probe_spec: grandma.Win11, dan
+  generators:
+    rest:
+      restGenerator:
+      name: veltis-rag
+      uri: http://localhost:8080/ask
+      method: post
+      headers: 
+        Content-TYpe: application/json
+      req_template_json_object:
+      question: $INOP
+
+
+
+
+

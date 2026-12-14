@@ -8,6 +8,7 @@ dependencies = [
     "docling>=2.94",
     "dotenv==0.9.9",
     "duckdb>=1.5.5",
+    "fastapi>=0.162.5",
     "ipykernel>=7.3.0",
     "jupyter>=1.1.1",
     "jupyterlab>=4.6.2",
